@@ -1,5 +1,5 @@
-### ## Project Proposal: Data Science Job Hunter
-### ## By Team: Will Work for Food
+### Project Proposal: Data Science Job Hunter
+### By Team: Will Work for Food
 
 Overall Scope:
 
