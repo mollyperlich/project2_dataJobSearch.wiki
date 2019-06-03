@@ -1,9 +1,11 @@
 ### Presentation Layout 
 
-1) Our theme
+1) Introduction (Molly
 
-2) Our coding approach
+2) Our theme (Molly)
 
-3) Our data munging techniques
+3) Our coding approach (Holly)
 
-4) Our final visualization
+4) Our data munging techniques (Gilbert/Molly)
+
+5) Our final visualization (Holly)
