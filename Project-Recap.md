@@ -9,5 +9,5 @@
 * Our landing page looks like a regular job search engine. However, when you choose the specific data job you are looking for, you're redirected to a dashboard with a map and graph visuals. 
 * The markers on our map show the number of current listings in that city and the average income per job title for that city. On the right of the map, a static graph shows the median housing prices for each city. Below, a state ranking scorecard populates based on the city marker that you click on. 
 
-Coding
+## Coding
 
