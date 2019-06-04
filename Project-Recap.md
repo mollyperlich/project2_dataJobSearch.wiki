@@ -1,4 +1,4 @@
-# Project 3 Recap: Team We are Team Will Work for Food
+# Project 3 Recap: Team Will Work for Food
 
 ## Approach
 
